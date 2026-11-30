@@ -1,0 +1,11 @@
+{
+  "functions": {
+    "api/[...all].js": { "maxDuration": 60 }
+  },
+  "rewrites": [
+    { "source": "/", "destination": "/public/index.html" },
+    { "source": "/studio", "destination": "/public/studio.html" },
+    { "source": "/logo.png", "destination": "/public/logo.png" },
+    { "source": "/files/:path*", "destination": "/api/files/:path*" }
+  ]
+}
